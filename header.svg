@@ -1,0 +1,35 @@
+<svg fill="none" viewBox="0 0 800 180" width="100%" height="180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="50%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#1F6FEB" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 40px;
+        fill: #FFFFFF;
+        animation: fadeIn 1.2s ease-in-out forwards;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        fill: #C9D1D9;
+        letter-spacing: 1px;
+        animation: fadeIn 1.8s ease-in-out forwards;
+      }
+      @keyframes fadeIn {
+        0% { opacity: 0; transform: translateY(6px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+  <rect width="800" height="180" rx="12" fill="url(#bg-grad)" />
+  <circle cx="720" cy="40" r="90" fill="#58A6FF" fill-opacity="0.12" />
+  <circle cx="80" cy="150" r="60" fill="#58A6FF" fill-opacity="0.08" />
+  <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" class="title">Builder &amp; Engineer</text>
+  <text x="50%" y="68%" dominant-baseline="middle" text-anchor="middle" class="subtitle">Civil Engineering × Software Dev × AI Workflows</text>
+</svg>
