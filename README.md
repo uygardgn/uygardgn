@@ -34,28 +34,27 @@
 
 ### 🧰 Tools & Focus Areas
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=docker&logoColor=white" alt="Microservices" /> 
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/E--Commerce-2ECC71?style=for-the-badge&logo=shopify&logoColor=white" alt="E-Commerce" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/AI%20Agents-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="AI Agents" />
   <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
+  <img src="https://img.shields.io/badge/SAP2000-003B73?style=for-the-badge&logoColor=white" alt="SAP2000" />
 </p>
 
 ---
 
 ### 📊 GitHub Stats
 
-<div>
+<div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=uygardgn&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="GitHub Stats" />
    
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uygardgn&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Top Languages" />
-</div>
+ <img src="https://streak-stats.demolab.com?user=uygardgn&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=10" alt="GitHub Streak" />
 
-<div>
-  <img src="https://streak-stats.demolab.com?user=uygardgn&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=10" alt="GitHub Streak" />
 </div>
 
 ---
