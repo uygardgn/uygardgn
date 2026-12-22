@@ -1,13 +1,70 @@
-# Project Starter Template
+<div align="center">
 
-A technology-agnostic starter template designed for AI-assisted development workflows (e.g., Google Antigravity IDE).
+  <img src="./header.svg" width="100%" alt="Header Banner" />
 
-## How to Use
-1. Click **Use this template** > **Create a new repository** on GitHub.
-2. Clone your new repository and open it in **Antigravity IDE**.
-3. Open the Agent Manager (`CTRL+E` / `CMD+E`) and run:
-   > "@PROJECT_SETUP_GUIDE.md dosyasını oku. Bu yeni proje için Faz 1 ve Faz 2'deki konuları benimle adım adım konuşup kararlaştır; onayladığımda tüm teknik kararları İngilizce olarak `docs/` klasörüne kaydet ve kurulumu tamamla."
+  <p align="center">
+    <b>Bridging physical engineering precision with modern software & AI-driven workflows.</b>
+  </p>
 
-## Conventions
-- **Code & Documentation:** English (identifiers, filenames, commit messages, `docs/*.md`).
-- **Comments & Chat:** Any language preferred by the user (e.g., Turkish).
+  <!-- Social & Contact Badges -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/uygardgn" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:uygardgn.code@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/uygardgn?tab=repositories">
+      <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
+    </a>
+  </p>
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🏗️ **Civil Engineer** with hands-on experience in structural analysis and engineering regulations.
+- 💻 **Former Backend Developer** focused on building clean, scalable, and maintainable systems.
+- 🤖 **AI-Workflow Enthusiast** — exploring multi-agent engineering pipelines, MCP integrations, and tools like Google Antigravity IDE & Stitch to turn ideas into working software faster.
+- 🛠️ **Stack-Agnostic Mindset** — I pick the right language, framework, and architecture after defining the problem, not before.
+
+---
+
+### 🧰 Tools & Focus Areas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=docker&logoColor=white" alt="Microservices" /> 
+  <img src="https://img.shields.io/badge/E--Commerce-2ECC71?style=for-the-badge&logo=shopify&logoColor=white" alt="E-Commerce" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/AI%20Agents-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uygardgn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uygardgn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=uygardgn&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+---
+
+### ⚡ Engineering Philosophy
+
+> *"Plan first, document the architecture, keep the code clean, and automate the repetitive parts."*
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=uygardgn&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views" />
+</div>
