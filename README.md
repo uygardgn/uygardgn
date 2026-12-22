@@ -51,11 +51,9 @@
 ### 📊 GitHub Stats
 
 <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uygardgn&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="Top Languages" />
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=uygardgn&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_radius=10" alt="GitHub Stats" />
-   
- <img src="https://streak-stats.demolab.com?user=uygardgn&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=10" alt="GitHub Streak" />
-
-</div>
+  <img src="https://streak-stats.demolab.com?user=uygardgn&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=10" alt="GitHub Streak" /></div>
 
 ---
 
