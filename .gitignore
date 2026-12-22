@@ -1,0 +1,28 @@
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets/
+
+# IDE & Editor Files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary Files
+*.log
+tmp/
+temp/
+
+# Note: Stack-specific ignore rules (e.g., node_modules/, bin/, obj/, __pycache__/, target/)
+# will be appended by the AI agent once the tech stack is finalized in Phase 2.
