@@ -57,10 +57,6 @@
 
 ---
 
-### ⚡ Engineering Philosophy
-
-> *"Plan first, document the architecture, keep the code clean, and automate the repetitive parts."*
-
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=uygardgn&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views" />
 </div>
